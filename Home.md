@@ -5,8 +5,9 @@ The bulk tools provide the ability to bulk-update bookmarks and lists within you
 * Change web address
 * Remove web address
 * Add web address
-* Change 'view online' button to use OpenURL
+* Change 'view online' to use OpenURL
 * Change importance
+* Add bookmarks to lists
 
 ## Overview of process (using XAMPP)
 
@@ -26,7 +27,7 @@ The bulk tools provide the ability to bulk-update bookmarks and lists within you
 
 ### Run the tool
 
-9. Run Apache via XAMPP
+9. Run Apache via XAMPP (link to readme 'Running the XAMPP environment'?)
 10. Go to the Bulk Tools webform
 11. Upload your CSV file to the right tool
 12. Run the tool and check the results
