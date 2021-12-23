@@ -21,13 +21,11 @@ The bulk tools provide the ability to bulk-update bookmarks and lists within you
 ### [Create your CSV file](https://github.com/jmunzer/bulk_tools/wiki/Create-your-CSV-file)
 
 5. Download your All Items report
-6. Extract Item IDs
-7. Create new URLs (if applicable)
-8. Create your CSV file (and preview in notepad)
+6. Create your CSV file (and preview in notepad)
 
 ### Run the tool
 
-9. Run Apache via XAMPP (link to readme 'Running the XAMPP environment'?)
-10. Go to the Bulk Tools webform
-11. Upload your CSV file to the right tool
-12. Run the tool and check the results
+7. Run Apache via XAMPP (link to readme 'Running the XAMPP environment'?)
+8. Go to the Bulk Tools webform
+9. Upload your CSV file to the right tool
+10. Run the tool and check the results
