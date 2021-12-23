@@ -14,9 +14,9 @@ The bulk tools provide the ability to bulk-update bookmarks and lists within you
 ### [Set up XAMPP and the Bulk Tool](https://github.com/jmunzer/bulk_tools/wiki/Set-up-XAMPP-and-the-Bulk-Tool)
 
 1. Get your credentials
-2. Download and install XAMPP (link to readme 'Installer' section'?)
-3. Download the Bulk Tools script (link to readme 'Putting the tool in the right place'?)
-4. Put your credentials into the script’s user.config file (link to readme 'Running the tool'?)
+2. Download and install XAMPP
+3. Download the Bulk Tools script
+4. Put your credentials into the script’s user.config file
 
 ### [Create your CSV file](https://github.com/jmunzer/bulk_tools/wiki/Create-your-CSV-file)
 
