@@ -23,7 +23,7 @@ The bulk tools provide the ability to bulk-update bookmarks and lists within you
 5. Download your All Items report
 6. Create your CSV file (and preview in notepad)
 
-### Run the tool
+### [Run the tool](https://github.com/jmunzer/bulk_tools/wiki/Run-the-Tool)
 
 7. Run Apache via XAMPP (link to readme 'Running the XAMPP environment'?)
 8. Go to the Bulk Tools webform
