@@ -1,5 +1,3 @@
-### Download and install XAMPP
-
 ## 1. Get your credentials
 The tool needs to know which tenancy to update, and who is updating it.
 
