@@ -5,7 +5,7 @@ _Note: the Bulk Tool cannot update archived lists or items on archived lists_
 
 I recommend saving a copy of the report, just in case you need to refer back to it.
 
-## Create your CSV file
+## 6. Create your CSV file
 The CSV file that you will upload to the Bulk Tools script tells it which items or lists to update, and how to update them. The CSV file must be in the correct format or the tool won't know what to do.
 
 ### Steps:
